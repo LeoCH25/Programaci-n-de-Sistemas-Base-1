@@ -100,6 +100,8 @@ Requisito: **Python 3.7 o más nuevo**. No usa librerías externas, así que no 
 
 Los archivos pueden estar en UTF-8 (con o sin BOM), UTF-16 o ANSI; el programa detecta cuál es.
 
+**En PyCharm.** Abre la carpeta `analizador-lexico-homescript` como proyecto (*File → Open*) y elige un intérprete de Python 3. En el selector de ejecución (arriba, junto al botón ▶) aparecen siete configuraciones ya listas, guardadas en `.run/`: *1 Programa valido*, *2 Errores lexicos*, *3 Modo detalle*, *4 Identificadores invalidos*, *5 Banco de pruebas*, *6 Pruebas automaticas* y *7 Tabla de simbolos*. Elige una y presiona ▶.
+
 **Versión con Flex (opcional).** `grammar/homescript.l` describe el mismo lexer para el generador Flex, y `grammar/lex.yy.c` es el código que Flex generó. Para compilarla se necesitan `flex` y `gcc` (Linux, macOS, WSL o MSYS2):
 
 ```
@@ -172,7 +174,7 @@ Línea 2, Columna 15: Símbolo desconocido '$' detectado.
 Resumen: 5 tokens reconocidos, 2 errores léxicos.
 ```
 
-Las entradas y salidas de todos los programas de prueba están en `tests/valid/`, `tests/invalid/` y `tests/salidas/`; las capturas de la ejecución, en `capturas/`.
+Las entradas y salidas de todos los programas de prueba están en `tests/valid/`, `tests/invalid/` y `tests/salidas/`; las capturas de la ejecución en PyCharm, en `capturas/`.
 
 ## Estructura del repositorio
 
@@ -204,5 +206,6 @@ analizador-lexico-homescript/
 │   ├── entregable_final.pdf   documento de demostración funcional
 │   ├── entregable_final.docx  el mismo documento, editable
 │   └── diagrama_automata.png
-└── capturas/              captura01 … captura08 (.png)
+├── capturas/              captura01 … captura08 (.png), tomadas en PyCharm (Windows)
+└── .run/                  7 configuraciones de ejecución para PyCharm
 ```
