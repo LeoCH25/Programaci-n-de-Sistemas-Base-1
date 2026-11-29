@@ -1,4 +1,4 @@
-# Unidad 2 · Validadores léxicos en `Token.py`
+# U2 A2 · Extensión de validadores léxicos en `Token.py`
 
 Analizador léxico del traductor de pseudocódigo (instrucciones de Turtle) hecho en clase, extendido con métodos auxiliares de validación en la clase `Token`.
 
